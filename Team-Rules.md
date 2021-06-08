@@ -43,6 +43,6 @@ ex) [Client] / quokka / update: Readme
 - Update A to B
 > A를 B로 업데이트 합니다.
 
-** 추가설명 필요시 여러 라인으로 줄바꿈하여 작성할 것 **
-** 한국어 / 영어 혼용 가능 **
-<a href="https://blog.ull.im/engineering/2019/03/10/logs-on-git.html">참고사이트</a>
+** 추가설명 필요시 여러 라인으로 줄바꿈하여 작성할 것 ** <br/>
+** 한국어 / 영어 혼용 가능 ** <br/>
+<a href="https://blog.ull.im/engineering/2019/03/10/logs-on-git.html">참고사이트</a> <br/>
