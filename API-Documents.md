@@ -1,37 +1,55 @@
 # API
 
-## Login & Logout
+## Login
 > #### Request
-![Login & Logout](https://images.velog.io/images/wldns12378/post/ca2e118f-6a8e-49a8-b726-8ebcf9eb1eba/login%20&%20logout_api.png)
-
+![](https://images.velog.io/images/wldns12378/post/54cffd79-468d-4f75-8f36-9b85a548694b/login.png)
 > #### Response
-![Login](https://images.velog.io/images/wldns12378/post/7f8c22e2-680c-44fa-bdbe-a0f301a29969/login%20res_api.png)
-![Logout](https://images.velog.io/images/wldns12378/post/4b05b452-c7de-42f0-9833-c042988892c8/logout%20res_api.png)
+![](https://images.velog.io/images/wldns12378/post/c46bda2f-7a04-4575-a878-537e6c6f738b/login.png)
 
-## signUp && userInfo
+## Logout
 > #### Request
-이미지
-
+![](https://images.velog.io/images/wldns12378/post/bdf7165a-88f5-4cb9-b11d-7dfac879d56f/logout.png)
 > #### Response
-이미지
+![](https://images.velog.io/images/wldns12378/post/91d5f494-8511-490e-9672-8af089063eb0/logout.png)
 
-## modify && addMyList
+## signUp
 > #### Request
-이미지
-
+![](https://images.velog.io/images/wldns12378/post/68a7b1ce-9c5b-4f09-b640-d6158f40a091/signup.png)
 > #### Response
-이미지
+![](https://images.velog.io/images/wldns12378/post/9be599ec-2727-4d9b-b052-f8dd69929454/signup.png)
+
+## userInfo
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/b1fe9018-c00d-4170-be23-cf8dc1397a8a/userinfo.png)
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/ba890e3a-b6d7-486a-851f-1e548e19cd5d/userinfo.png)
+
+## modify
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/bf51d932-1326-4345-a06a-4f14feb29854/modify_userinfo.png)
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/49a319ef-1397-4b7e-93da-8a1ec7cc8042/modify%20userinfo.png)
+
+## addMyList
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/0402742d-8ba9-42ce-9c91-262d8cdcd789/addmylist.png)
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/359353ea-e302-4e16-8f36-6cf50f45b214/addmylist.png)
 
 ## getMyList
 > #### Request
-이미지
-
+![](https://images.velog.io/images/wldns12378/post/5238681a-b411-4e46-ad1d-84b2f0fab151/getmylist.png)
 > #### Response
-이미지
+![](https://images.velog.io/images/wldns12378/post/9b7c501d-5b3f-42cd-bbba-80e4db847bce/getmylist.png)
 
-## auth && music
+## auth
 > #### Request
-이미지
-
+![](https://images.velog.io/images/wldns12378/post/b032d743-bd64-4d0e-9131-b83996435108/user_auth.png)
 > #### Response
-이미지
+![](https://images.velog.io/images/wldns12378/post/c660cfcf-69bb-4659-b45d-09d8534563b5/user%20auth.png)
+
+## music
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/51ac11ea-849f-4aaa-8f00-90124b21230d/getNodongyo.png)
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/9ab59a53-3b98-4cc4-951f-0578b0f3e622/getnodongyo.png)
