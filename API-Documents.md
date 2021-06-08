@@ -1,5 +1,7 @@
 # API
 
+![image](http://url.to/image.png "Title" {width=40px height=400px})
+
 ## Login & Logout
 > #### Request
 ![Login & Logout](https://images.velog.io/images/wldns12378/post/ca2e118f-6a8e-49a8-b726-8ebcf9eb1eba/login%20&%20logout_api.png)
