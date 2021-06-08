@@ -1,4 +1,4 @@
-# TEAM NodongU
+# TEAM 10 Coco
 
 ## 프로젝트 소개
 
