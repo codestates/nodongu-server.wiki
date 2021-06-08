@@ -46,3 +46,39 @@ ex) [Client] / quokka / update: Readme
 ** 추가설명 필요시 여러 라인으로 줄바꿈하여 작성할 것 ** <br/>
 ** 한국어 / 영어 혼용 가능 ** <br/>
 <a href="https://blog.ull.im/engineering/2019/03/10/logs-on-git.html">참고사이트</a> <br/>
+
+### Isuue 형식
+[사전조건]
+Issue 해결에 필요한 사전 요건 기재
+ [절차]
+해당 issue가 발현되기 전까지의 flow 기재 
+
+Ex) 
+1. 관리자 로그인
+2. 대시보드 > 가상리소스 현황 > 작업명 선택
+3. 가상화 서비스 > 가상 서버 > 보안그룹 화면 진입
+4. 보안그룹명 선택
+5. 규칙 수정가능 여부 확인
+ [수행결과]
+Issue 해결을 위한 실질적인 해결책 기재 
+
+[기대사항]
+Issue 해결 후 기대되는 사항 기재
+
+### branch 이름 형식
+- feat / login
+- fix / readme
+
+### 변수 & 컴포넌트 이름 (camelCase)
+- ex) clientLogin, userLogout ...
+
+### 파일 & 생성자 이름 (PascalCase)
+- ex) SuperFood, RealBBang ...
+
+### Node & Npm Version
+- `node: v14.17.9`
+- `npm: v6.14.13`
+
+### Code style synchronization
+- Prettier
+- ESLint(예정)
