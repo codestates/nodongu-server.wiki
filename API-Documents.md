@@ -25,7 +25,7 @@
 > #### Request
 ![](https://images.velog.io/images/wldns12378/post/b1fe9018-c00d-4170-be23-cf8dc1397a8a/userinfo.png)
 > #### Response
-![](https://images.velog.io/images/wldns12378/post/ba890e3a-b6d7-486a-851f-1e548e19cd5d/userinfo.png)
+![](https://www.notion.so/8be7274ad9d14a46b718a50ff76595f5#2eb0dfb7b13c490f9da16d47142fd99b)
 <br />
 
 ## modify
