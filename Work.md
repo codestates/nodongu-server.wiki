@@ -41,6 +41,7 @@ Contribution (진행 중):
 - DB 설계 ( DB Schema, Sequelize, Migration )  
 - API 제작 
 - Authentification (token management)
+- RDS 세팅
 
 ----
 
