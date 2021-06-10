@@ -8,5 +8,5 @@
    * [Wireframe](https://github.com/codestates/nodongu-server/wiki/Wireframe)
    * [API](https://github.com/codestates/nodongu-server/wiki/API-Documents)
    * [Flow Chart](https://github.com/codestates/nodongu-server/wiki/WorkFlowChart)
-   * [App View]()
+   * [App View](차후 구현 예정)
 4. [Memoirs]()
