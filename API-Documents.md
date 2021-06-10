@@ -44,7 +44,7 @@
 
 ## getMyList
 > #### Request
-![](https://images.velog.io/images/wldns12378/post/5238681a-b411-4e46-ad1d-84b2f0fab151/getmylist.png)
+![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F9ae6b091-a9c3-4f9c-8780-fbad36683214%2Fmylist_get_req.jpg?id=be6305c1-8298-4f77-95b8-0704a7117226&table=block&spaceId=5e66077a-2a28-4aee-896f-1d5147c55235&width=3700&userId=2b4b78e6-4d6c-4212-8d42-a9f74fa62710&cache=v2)
 > #### Response
 ![](https://images.velog.io/images/wldns12378/post/9b7c501d-5b3f-42cd-bbba-80e4db847bce/getmylist.png)
 <br />
