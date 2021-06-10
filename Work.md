@@ -30,7 +30,7 @@ Contribution (진행 중):
 
 ---
 
-#### 하승용 
+> 하승용 
 
 Position: Back-end
 
@@ -44,7 +44,7 @@ Contribution (예정):
 
 ----
 
-#### 박상우 
+> 박상우 
 
 Position: Back-end, 팀장
 
