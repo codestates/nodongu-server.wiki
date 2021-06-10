@@ -25,7 +25,7 @@
 > #### Request
 ![](https://images.velog.io/images/wldns12378/post/b1fe9018-c00d-4170-be23-cf8dc1397a8a/userinfo.png)
 > #### Response
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0db374c6-f40d-40d1-9a44-773259cdb1f3%2Fuserinfo_get_res_(1).jpg?id=2eb0dfb7-b13c-490f-9da1-6d47142fd99b&table=block&spaceId=5e66077a-2a28-4aee-896f-1d5147c55235&width=3700&userId=2b4b78e6-4d6c-4212-8d42-a9f74fa62710&cache=v2)
+![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6133000d-0e60-4bf3-baec-e38d5864153e%2Fuserinfo_get_resp.jpg?id=420ebf06-7a97-4248-8230-ecbe81e762c1&table=block&spaceId=5e66077a-2a28-4aee-896f-1d5147c55235&width=3700&userId=2b4b78e6-4d6c-4212-8d42-a9f74fa62710&cache=v2)
 <br />
 
 ## modify
