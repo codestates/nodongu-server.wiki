@@ -1,6 +1,6 @@
 1. [Home](https://github.com/codestates/nodongu-server/wiki)
 2. TEAM
-   * [Work]()
+   * [Work](https://github.com/codestates/nodongu-server/wiki/Work)
    * [Team Rule](https://github.com/codestates/nodongu-server/wiki/Team-Rules)  
 3. PLAN
    * [Requirements](https://github.com/codestates/nodongu-server/wiki/Requirements)
