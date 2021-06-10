@@ -36,7 +36,7 @@ Position: Back-end
 
 Stack: Nodejs, Express, Mysql, Sequelize, RDS, EC2, S3
 
-Contribution (예정): 
+Contribution (진행 중): 
 
 - DB 설계 ( DB Schema, Sequelize, Migration )  
 - API 제작 
@@ -50,7 +50,7 @@ Position: Back-end, 팀장
 
 Stack: Nodejs, Express, Mysql, Sequelize, RDS, EC2, S3 
 
-Contribution (예정):
+Contribution (진행 중):
 
 - 프로젝트 아이디어 구상
 - 회원정보 CRUD routing
