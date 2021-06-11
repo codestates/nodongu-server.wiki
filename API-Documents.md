@@ -42,12 +42,6 @@
 ![](https://images.velog.io/images/wldns12378/post/c660cfcf-69bb-4659-b45d-09d8534563b5/user%20auth.png)
 <br />
 
-## music
-> #### Request
-![](https://images.velog.io/images/wldns12378/post/51ac11ea-849f-4aaa-8f00-90124b21230d/getNodongyo.png)
-> #### Response
-![](https://images.velog.io/images/wldns12378/post/9ab59a53-3b98-4cc4-951f-0578b0f3e622/getnodongyo.png)
-
 ## addMyList
 > #### Request
 ![](https://images.velog.io/images/wldns12378/post/5f91a929-a942-4bc3-b639-05fd1422762f/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-10%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%208.50.40.png)
