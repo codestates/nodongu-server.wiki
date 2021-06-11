@@ -46,7 +46,7 @@ ex) [Client] / quokka / update: Readme
 
 ** 추가설명 필요시 여러 라인으로 줄바꿈하여 작성할 것 ** <br/>
 ** 한국어 / 영어 혼용 가능 ** <br/>
-** Remote dev branch에도 꼭 푸쉬하기 (백업용) 
+** Remote dev branch에도 꼭 푸쉬하기 (백업용) ** <br/>
 <a href="https://blog.ull.im/engineering/2019/03/10/logs-on-git.html">참고사이트</a> <br/>
 
 ### Isuue 형식
