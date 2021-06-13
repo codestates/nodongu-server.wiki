@@ -56,6 +56,14 @@
 ![](https://images.velog.io/images/wldns12378/post/49a319ef-1397-4b7e-93da-8a1ec7cc8042/modify%20userinfo.png)
 <br /><br />
 
+## deleteUser
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/08117545-621f-439f-b03e-f86baa48dd46/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-13%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.35.34.png)
+<br />
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/f521c4e6-7750-4dd6-9632-b773bd81c04e/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-13%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.35.38.png)
+<br /><br />
+
 ## auth
 > #### Request
 ![](https://images.velog.io/images/wldns12378/post/b032d743-bd64-4d0e-9131-b83996435108/user_auth.png)
