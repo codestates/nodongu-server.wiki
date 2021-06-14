@@ -8,6 +8,10 @@
 ![SignUp](https://images.velog.io/images/jy777hi/post/a4b1cd2e-4f13-4a19-9a21-b39608095ddd/image.png)
 <br><br>
 
+> ### **popup**
+![](https://images.velog.io/images/jy777hi/post/05bd298c-c8d3-419d-8e78-c5ac5899e504/image.png)
+<br><br>
+
 > ### **Modify** 
 ![](https://images.velog.io/images/wldns12378/post/75e2fc84-1718-4695-9374-425af4edd929/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-10%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%2011.25.26.png)
 <br><br>
