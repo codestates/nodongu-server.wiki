@@ -9,7 +9,7 @@
 <br><br>
 
 > ### **popup**
-![](https://images.velog.io/images/jy777hi/post/05bd298c-c8d3-419d-8e78-c5ac5899e504/image.png)
+![](https://images.velog.io/images/jy777hi/post/fda4a0fa-4e60-448c-96d2-cb3aaba3c090/image.png)
 <br><br>
 
 > ### **Modify** 
