@@ -90,7 +90,7 @@
 
 ## addMyList
 > #### Request
-![](https://images.velog.io/images/wldns12378/post/5f91a929-a942-4bc3-b639-05fd1422762f/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-10%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%208.50.40.png)
+![](https://images.velog.io/images/wldns12378/post/75600994-0ee6-46c5-9e41-acd05635f542/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2011.40.27.png)
 <br />
 > #### Response
 ![](https://images.velog.io/images/wldns12378/post/a53b2e12-43ad-4849-87b9-4cc3f4176ec2/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-10%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%208.50.44.png)
@@ -106,7 +106,7 @@
 
 ## AddMusic
 > #### Request
-![](https://images.velog.io/images/wldns12378/post/31560ca5-2fbd-4016-98dc-00523bff70ac/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-10%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%208.51.01.png)
+![](https://images.velog.io/images/wldns12378/post/6817e1e0-a8b1-4293-85a9-c61d17f291ea/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2011.39.21.png)
 <br />
 > #### Response
 ![](https://images.velog.io/images/wldns12378/post/8c0e3862-2263-41a0-bea0-f7089614e83c/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-10%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%208.51.06.png)
