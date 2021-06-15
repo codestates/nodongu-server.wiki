@@ -5,7 +5,7 @@
 ex) [Client] / quokka / update: Readme
 
 ** Merge는 평일 오전 10시, 오후 6시 하루 두번 규칙적으로 실행 => conflict를 최소화 
-단, 필요에 의해 팀 내 공지 후 원하는 시간에 merge 가능
+단, 필요에 의해 팀 내 공지 후 원하는 시간에 merge 가능 **
 
 ### Commit Message 형식
 1. Fix
