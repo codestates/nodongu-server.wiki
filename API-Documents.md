@@ -48,12 +48,28 @@
 ![](https://images.velog.io/images/wldns12378/post/84d931cc-92e0-485e-b2fb-937245042c17/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-11%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%204.19.48.png)
 <br /><br />
 
-## modify
+## modify nickname
 > #### Request
-![](https://images.velog.io/images/wldns12378/post/bf51d932-1326-4345-a06a-4f14feb29854/modify_userinfo.png)
+![](https://images.velog.io/images/wldns12378/post/d00d957c-90de-41c1-b759-81ee0953ce8b/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%206.28.42.png)
 <br />
 > #### Response
-![](https://images.velog.io/images/wldns12378/post/49a319ef-1397-4b7e-93da-8a1ec7cc8042/modify%20userinfo.png)
+![](https://images.velog.io/images/wldns12378/post/70598283-4740-40bf-8197-212d75cb7b91/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%206.28.45.png)
+<br /><br />
+
+## modify image
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/671b2191-a0ac-4fa5-96a5-1f41f41c35ca/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%206.28.55.png)
+<br />
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/2d4b5f7e-eeda-413a-927a-9140dba86d5c/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%206.28.59.png)
+<br /><br />
+
+## modify password
+> #### Request
+![](https://images.velog.io/images/wldns12378/post/aadddbd5-480f-4494-b552-3da7ed4333ce/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%206.29.05.png)
+<br />
+> #### Response
+![](https://images.velog.io/images/wldns12378/post/17e16e57-a1c4-40b7-9866-922c303fb827/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-15%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%206.29.09.png)
 <br /><br />
 
 ## deleteUser
