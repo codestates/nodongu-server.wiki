@@ -80,12 +80,12 @@
 ![](https://images.velog.io/images/wldns12378/post/f521c4e6-7750-4dd6-9632-b773bd81c04e/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-13%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.35.38.png)
 <br /><br />
 
-## auth
+## Check Auth
 > #### Request
 ![](https://images.velog.io/images/wldns12378/post/b032d743-bd64-4d0e-9131-b83996435108/user_auth.png)
 <br />
 > #### Response
-![](https://images.velog.io/images/wldns12378/post/c660cfcf-69bb-4659-b45d-09d8534563b5/user%20auth.png)
+![](https://images.velog.io/images/wldns12378/post/e2d101f3-efe3-422e-ac3c-0e26a50e4cd1/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-06-17%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%201.33.21.png)
 <br /><br />
 
 ## addMyList
