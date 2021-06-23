@@ -81,7 +81,7 @@ Issue 해결 후 기대되는 사항 기재
 - ex) SuperFood, RealBBang ...
 
 ### Node & Npm Version
-- `node: v14.17.9`
+- `node: v14.17.1`
 - `npm: v6.14.13`
 
 ### Code style synchronization
