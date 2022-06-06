@@ -14,7 +14,6 @@ NodongU를 통해 당신의 작업 생산성을 극대화시켜보세요!
 
 
 
-후원문의: 88parksw@gmail.com  
 
    
 
