@@ -4,7 +4,7 @@ Position: Front-end
 
 Stack: HTML, CSS, Javascript, React, React-router, S3
 
-Contribution (진행 중): 
+Contribution: 
 
 - 키워드선택 페이지
 - 회원 수정 페이지
@@ -19,7 +19,7 @@ Position: Front-end
 
 Stack: HTML, CSS, Javascript, React, React-router, S3
 
-Contribution (진행 중):
+Contribution:
 
 - 로그인페이지 (로그인 요청)
 - 메인 페이지 (playlist에 노래 담기 요청, 셔플기능, 자동재생기능)
@@ -36,7 +36,7 @@ Position: Back-end
 
 Stack: Nodejs, Express, Mysql, Sequelize, RDS, EC2, S3
 
-Contribution (진행 중): 
+Contribution: 
 
 - DB 설계 ( DB Schema, Sequelize, Migration )  
 - API 제작 
@@ -51,7 +51,7 @@ Position: Back-end, 팀장
 
 Stack: Nodejs, Express, Mysql, Sequelize, RDS, EC2, S3 
 
-Contribution (진행 중):
+Contribution:
 
 - 프로젝트 아이디어 구상
 - 회원정보 CRUD routing
